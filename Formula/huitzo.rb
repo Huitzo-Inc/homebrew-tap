@@ -4,24 +4,24 @@
 class Huitzo < Formula
   desc "Launcher and CLI manager for Huitzo Intelligence Packs (macOS: Apple Silicon only)"
   homepage "https://huitzo.ai"
-  version "0.4.0"
+  version "0.5.0"
   license :cannot_represent # Huitzo Source-Available License — see LICENSE
 
   on_macos do
     on_arm do
       url "https://github.com/Huitzo-Inc/huitzo-launcher/releases/download/v#{version}/huitzo-aarch64-apple-darwin"
-      sha256 "b2339ed7ca193e38a1c1081f447c5ec2a286b6207cec6d5fe755619dfb4a9bdd"
+      sha256 "584fefecd22a8a3799a4e314f8a2fe4ab99473fa46fbbbf594f869674faeef0d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Huitzo-Inc/huitzo-launcher/releases/download/v#{version}/huitzo-aarch64-unknown-linux-musl"
-      sha256 "a72ac43220fdc332ac0ede4123ea6d613550746c6a9237c7fa21112ab47763bc"
+      sha256 "8daeb37a3b54547c6e66cd38a1a6d5961a25af746e8ec474f5ededf3675a417b"
     end
     on_intel do
       url "https://github.com/Huitzo-Inc/huitzo-launcher/releases/download/v#{version}/huitzo-x86_64-unknown-linux-musl"
-      sha256 "b8fd9bd352121a0a4970532fc010857b437c9c1c596f2611902ed7a5d68de4f7"
+      sha256 "31c61443e0a999c7ca5f6d4a768ac4fca4cd1df9888834a99a2e427d0a3e3598"
     end
   end
 
